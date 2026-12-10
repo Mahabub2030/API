@@ -10,7 +10,7 @@ This project was developed for **Assignment 2** with a feature-based layered arc
 
 ## 🚀 Live Demo
 
-**Live API:** `https://your-eventhive-api-url.com`
+**Live API:** `https://event-hive-api-zs.vercel.app`
 
 > Replace the URL above with your actual deployed backend URL.
 
@@ -18,7 +18,7 @@ This project was developed for **Assignment 2** with a feature-based layered arc
 
 ## 📦 GitHub Repository
 
-**Repository:** `https://github.com/yourusername/eventhive-api`
+**Repository:** `https://github.com/Mahabub2030/API`
 
 > Replace with your actual GitHub repository URL.
 
@@ -287,7 +287,7 @@ PORT=5000
 ## 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/eventhive-api.git
+git clone https://github.com/yourusername/API.git
 ```
 
 ```bash
@@ -370,7 +370,7 @@ http://localhost:5000/api/v1
 Production:
 
 ```text
-https://your-eventhive-api-url.com/api/v1
+https://event-hive-api-zs.vercel.app/api/v1
 ```
 
 ---
